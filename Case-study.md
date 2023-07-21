@@ -4,7 +4,7 @@
 
 ## Breakout Session #2 Pre-session downloads
 
-Code:  __
+Code:  ALTER AUTHORIZATION ON DATABASE::BankCaseStudy TO sa;
 
 ## Breakout Session #3 Pre-session downloads
 
