@@ -13,6 +13,9 @@ https://lib.accelebrate.com/202307_DBC/setup/breakout/02-mpF4RF/Breakout02-Pre_B
 
 
 ## Breakout Session #3 Pre-session downloads
+https://lib.accelebrate.com/202307_DBC/setup/breakout/03-DYJQkA/Breakout03-Pre.zip
+https://lib.accelebrate.com/202307_DBC/setup/breakout/03-DYJQkA/Breakout03-Pre_Batchfile.bat
+
 
 
 ## Breakout Session #3 Mid-session downloads
