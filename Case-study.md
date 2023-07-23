@@ -7,11 +7,16 @@
 
 Code:  ALTER AUTHORIZATION ON DATABASE::BankCaseStudy TO sa;
 
+
 ## Breakout Session #3 Pre-session downloads
+
 
 ## Breakout Session #3 Mid-session downloads
 
 ## Breakout Session #4 Pre-session downloads
+
+[Breakout04-Pre.zip](https://github.com/accfiles/2307-dbc/files/12137508/Breakout04-Pre.zip)
+
 
 ## Breakout Session #5 Pre-session downloads
 
