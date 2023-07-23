@@ -1,6 +1,7 @@
 # Case study links
 
 ## Breakout Session #1 Pre-session downloads
+[Breakout01-Pre.zip](https://github.com/accfiles/2307-dbc/files/12137499/Breakout01-Pre.zip)
 
 ## Breakout Session #2 Pre-session downloads
 
