@@ -46,6 +46,10 @@ https://lib.accelebrate.com/202307_DBC/setup/breakout/07-xTnrY4/Breakout07-Pre_B
 
 ## Breakout Session #8 Pre-session downloads
 
+https://lib.accelebrate.com/202307_DBC/setup/breakout/08-oWePjW/Breakout08-Pre.zip
+https://lib.accelebrate.com/202307_DBC/setup/breakout/08-oWePjW/Breakout08-Pre_Batchfile.bat
+ 
+
 ## Breakout Session #8 Post-session downloads
 
 
